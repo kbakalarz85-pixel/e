@@ -1,0 +1,41 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "doggilikesgirls.santa-hats",
+	"name": "Santa Hats",
+	"version": "v1.0.0",
+	"developer": "doggilikesgirls",
+	"description": "Świąteczne czapki Mikołaja na ikonach! 🎅",
+	"resources": {
+		"sprites": ["resources/*.png"]
+	},
+	"settings": {
+		"hat-scale": {
+			"type": "float",
+			"name": "Rozmiar czapki",
+			"description": "Skala czapki względem ikony.",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 2.0,
+			"control": { "slider": true }
+		},
+		"show-in-menus": {
+			"type": "bool",
+			"name": "Czapki w menu",
+			"description": "Pokaż czapki też w menu, garażu, profilach itd. (wymaga restartu gry).",
+			"default": true,
+			"restart-required": true
+		},
+		"show-in-game": {
+			"type": "bool",
+			"name": "Czapka w poziomie",
+			"description": "Pokaż czapkę na ikonie gracza podczas gry.",
+			"default": true
+		}
+	}
+}
